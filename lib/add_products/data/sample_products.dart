@@ -1,0 +1,90 @@
+import '../models/product.dart';
+
+/// Datos de ejemplo tomados del diseño.
+const sampleProducts = [
+  Product(
+    id: 1,
+    code: '1347',
+    name: 'Ulises Guapo',
+    price: 300,
+    stockLabel: 'Stock: 8',
+  ),
+  Product(
+    id: 2,
+    code: '1347',
+    name: 'Ulises Guapo',
+    price: 300,
+    stockLabel: 'Stock: 8',
+  ),
+  Product(
+    id: 3,
+    code: '1347',
+    name: 'Ulises Guapo',
+    price: 300,
+    stockLabel: 'Stock: 8',
+  ),
+  Product(
+    id: 4,
+    code: '1347',
+    name: 'Ulises Guapo',
+    price: 300,
+    stockLabel: 'Stock: 8',
+  ),
+  Product(
+    id: 5,
+    code: '1347',
+    name: 'Ulises Guapo',
+    price: 300,
+    stockLabel: 'Stock: 8',
+  ),
+  Product(
+    id: 6,
+    code: '1347',
+    name: 'Chocolate Cupcake',
+    price: 300,
+    stockLabel: 'Stock: 8',
+  ),
+  Product(
+    id: 7,
+    code: '1347',
+    name: 'Chocolate Cupcake',
+    price: 300,
+    stockLabel: 'Kilogramos: 8',
+  ),
+  Product(
+    id: 8,
+    code: '1347',
+    name: 'Chocolate Cupcake',
+    price: 300,
+    stockLabel: 'Metros: 8',
+  ),
+  Product(
+    id: 9,
+    code: '1347',
+    name: 'Chocolate Cupcake',
+    price: 300,
+    stockLabel: '3 variantes con stock: 8',
+  ),
+  Product(
+    id: 10,
+    code: '1347',
+    name: 'Chocolate Cupcake',
+    price: 300,
+    stockLabel: 'Stock: 8',
+  ),
+  Product(
+    id: 11,
+    code: '1347',
+    name: 'Chocolate Cupcake',
+    price: 300,
+    stockLabel: 'Stock: 8',
+  ),
+  Product(
+    id: 12,
+    code: '1347',
+    name: 'Chocolate Cupcake',
+    price: 300,
+    stockLabel: 'Stock: 8',
+  ),
+  Product(id: 13, code: '', stockLabel: 'Stock: 8'),
+];
